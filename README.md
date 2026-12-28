@@ -1,16 +1,22 @@
 ![banner](githubbanner.png)
-HELLO WORLD, ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Nattapat Jitsom
-====================================================================================================================================
 
-B.Ed.Tech Full-Stack junior Student Dev.
-------------------------
+# Nam (Nattapat2871)
 
-I've been really into computers ever since I was young. I went from being a kid hooked on games to wanting to actually develop things – like apps, games, and more.
+I build websites, Discord bots and Minecraft systems, and I have been doing it since 2022. I founded [Zuinami Studio](https://github.com/Zuinami) and I am studying information technology in Thailand.
 
-* 🌍  I'm based in Chiang Mai, Thailand
-* 🧠  I'm learning a new GOlang Python Java And MySQL
-* ⚡  kuru kuru kururin
-* 📲  contact me here [discord](https://discord.gg/RbyUEseDYP)
+## Selected work
+
+* **Websites:** Wat Ban Khun, Nam Accounts, osu live
+* **Payments:** NamPayments, QR payments that match each transfer to its bill
+* **Discord bots:** Rurina Ame (server protection), Rurina Melody (music)
+* **Minecraft:** NamLauncher, TeddyBlock, MoonLightMC, and mods and plugins on [Modrinth](https://modrinth.com/user/nattapat2871)
+
+## Work with me
+
+* **Fastwork:** [packages and prices](https://fastwork.co/user/nattapat2871), with chat and orders on the platform
+* **Direct:** [me@nattapat2871.me](mailto:me@nattapat2871.me). Tell me what you want to build and when you need it.
+
+If you found me on Fastwork, please keep the chat and the order there.
 
 <a href="https://www.github.com/nattapat2871" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/github/followers/nattapat2871?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
@@ -23,7 +29,7 @@ src="https://img.shields.io/github/followers/nattapat2871?logo=github&style=for-
 <a href="https://discord.com/users/1007237437627572275"><img src="https://ame-api.nattapat2871.me/v1/user/1007237437627572275.svg"></a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nattapat2871)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nattapat2871@gmail.com)
+[![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge)](mailto:me@nattapat2871.me)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1007237437627572275)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/nattapat2871)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nattapat2871)
